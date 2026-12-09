@@ -1,20 +1,20 @@
 {
-  "name": "kaitaistruct",
-  "package": "kaitaistruct",
-  "version": "1.0.0",
-  "title": "مكتبة kaitaistruct — مكتبة kaitaistruct للغة APL للغة APL",
-  "description": "مكتبة kaitaistruct للغة APL. كلمات عربية للغة APL تلف حزمة kaitaistruct.",
-  "entry": "kaitaistruct_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kaitaistruct"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kaitaistruct"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kaitaistruct"
+ "name": "kaitaistruct",
+ "package": "kaitaistruct",
+ "version": "1.0.0",
+ "title": "مكتبة kaitaistruct للغة APL",
+ "description": "مكتبة kaitaistruct للغة APL. كلمات عربية للغة APL تلف حزمة kaitaistruct.",
+ "entry": "kaitaistruct_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kaitaistruct"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kaitaistruct"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kaitaistruct"
 }
