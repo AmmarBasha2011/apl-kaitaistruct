@@ -3,7 +3,7 @@
  "package": "kaitaistruct",
  "version": "1.0.0",
  "title": "مكتبة kaitaistruct للغة APL",
- "description": "مكتبة kaitaistruct للغة APL. كلمات عربية للغة APL تلف حزمة kaitaistruct.",
+ "description": "قراءة البيانات الثنائية بأوصاف تصريحية بأسماء عربية: البنى القابلة للقراءة والكتابة والتحقق.",
  "entry": "kaitaistruct_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
